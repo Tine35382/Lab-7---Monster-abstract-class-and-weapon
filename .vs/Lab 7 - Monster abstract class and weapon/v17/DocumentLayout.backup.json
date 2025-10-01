@@ -1,0 +1,152 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Unity\\Lab 7 - Monster abstract class and weapon\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5F3081E4-026F-5FC8-F2C7-5E164B87AD4A}|Assembly-CSharp.csproj|d:\\unity\\lab 7 - monster abstract class and weapon\\assets\\scenes\\scrip\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F3081E4-026F-5FC8-F2C7-5E164B87AD4A}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\scrip\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F3081E4-026F-5FC8-F2C7-5E164B87AD4A}|Assembly-CSharp.csproj|D:\\Unity\\Lab 7 - Monster abstract class and weapon\\assets\\scenes\\scrip\\character.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F3081E4-026F-5FC8-F2C7-5E164B87AD4A}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\scrip\\character.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F3081E4-026F-5FC8-F2C7-5E164B87AD4A}|Assembly-CSharp.csproj|D:\\Unity\\Lab 7 - Monster abstract class and weapon\\assets\\scenes\\scrip\\monster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F3081E4-026F-5FC8-F2C7-5E164B87AD4A}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\scrip\\monster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F3081E4-026F-5FC8-F2C7-5E164B87AD4A}|Assembly-CSharp.csproj|d:\\unity\\lab 7 - monster abstract class and weapon\\assets\\scenes\\scrip\\weapon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F3081E4-026F-5FC8-F2C7-5E164B87AD4A}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\scrip\\weapon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F3081E4-026F-5FC8-F2C7-5E164B87AD4A}|Assembly-CSharp.csproj|D:\\Unity\\Lab 7 - Monster abstract class and weapon\\assets\\scenes\\scrip\\ore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F3081E4-026F-5FC8-F2C7-5E164B87AD4A}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\scrip\\ore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F3081E4-026F-5FC8-F2C7-5E164B87AD4A}|Assembly-CSharp.csproj|D:\\Unity\\Lab 7 - Monster abstract class and weapon\\assets\\scenes\\scrip\\goblin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F3081E4-026F-5FC8-F2C7-5E164B87AD4A}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\scrip\\goblin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F3081E4-026F-5FC8-F2C7-5E164B87AD4A}|Assembly-CSharp.csproj|D:\\Unity\\Lab 7 - Monster abstract class and weapon\\assets\\scenes\\scrip\\dragon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F3081E4-026F-5FC8-F2C7-5E164B87AD4A}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\scrip\\dragon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F3081E4-026F-5FC8-F2C7-5E164B87AD4A}|Assembly-CSharp.csproj|D:\\Unity\\Lab 7 - Monster abstract class and weapon\\assets\\scenes\\scrip\\hero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F3081E4-026F-5FC8-F2C7-5E164B87AD4A}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\scrip\\hero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Weapon.cs",
+              "DocumentMoniker": "D:\\Unity\\Lab 7 - Monster abstract class and weapon\\Assets\\Scenes\\Scrip\\Weapon.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Scrip\\Weapon.cs",
+              "ToolTip": "D:\\Unity\\Lab 7 - Monster abstract class and weapon\\Assets\\Scenes\\Scrip\\Weapon.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Scrip\\Weapon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T06:53:32.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Dragon.cs",
+              "DocumentMoniker": "D:\\Unity\\Lab 7 - Monster abstract class and weapon\\Assets\\Scenes\\Scrip\\Dragon.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Scrip\\Dragon.cs",
+              "ToolTip": "D:\\Unity\\Lab 7 - Monster abstract class and weapon\\Assets\\Scenes\\Scrip\\Dragon.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Scrip\\Dragon.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T06:14:02.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Goblin.cs",
+              "DocumentMoniker": "D:\\Unity\\Lab 7 - Monster abstract class and weapon\\Assets\\Scenes\\Scrip\\Goblin.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Scrip\\Goblin.cs",
+              "ToolTip": "D:\\Unity\\Lab 7 - Monster abstract class and weapon\\Assets\\Scenes\\Scrip\\Goblin.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Scrip\\Goblin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T06:13:59.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Hero.cs",
+              "DocumentMoniker": "D:\\Unity\\Lab 7 - Monster abstract class and weapon\\Assets\\Scenes\\Scrip\\Hero.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Scrip\\Hero.cs",
+              "ToolTip": "D:\\Unity\\Lab 7 - Monster abstract class and weapon\\Assets\\Scenes\\Scrip\\Hero.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Scrip\\Hero.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAmwEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T05:41:57.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Main.cs",
+              "DocumentMoniker": "D:\\Unity\\Lab 7 - Monster abstract class and weapon\\Assets\\Scenes\\Scrip\\Main.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Scrip\\Main.cs",
+              "ToolTip": "D:\\Unity\\Lab 7 - Monster abstract class and weapon\\Assets\\Scenes\\Scrip\\Main.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Scrip\\Main.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAowHYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T05:41:54.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Monster.cs",
+              "DocumentMoniker": "D:\\Unity\\Lab 7 - Monster abstract class and weapon\\Assets\\Scenes\\Scrip\\Monster.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Scrip\\Monster.cs",
+              "ToolTip": "D:\\Unity\\Lab 7 - Monster abstract class and weapon\\Assets\\Scenes\\Scrip\\Monster.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Scrip\\Monster.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAmwFAAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T05:41:52.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "character.cs",
+              "DocumentMoniker": "D:\\Unity\\Lab 7 - Monster abstract class and weapon\\Assets\\Scenes\\Scrip\\character.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Scrip\\character.cs",
+              "ToolTip": "D:\\Unity\\Lab 7 - Monster abstract class and weapon\\Assets\\Scenes\\Scrip\\character.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Scrip\\character.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAwwBsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T05:40:40.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Ore.cs",
+              "DocumentMoniker": "D:\\Unity\\Lab 7 - Monster abstract class and weapon\\Assets\\Scenes\\Scrip\\Ore.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Scrip\\Ore.cs",
+              "ToolTip": "D:\\Unity\\Lab 7 - Monster abstract class and weapon\\Assets\\Scenes\\Scrip\\Ore.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Scrip\\Ore.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwBQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T06:14:04.915Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
